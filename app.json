@@ -20,10 +20,29 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "package": "com.akshit0118.VisionAssist"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "721f2231-a870-4047-a182-72bfdd78575f"
+      }
+    },
+    "plugins": [
+  [
+    "react-native-vision-camera",
+    {
+      "cameraPermissionText": "Allow VisionAssist to use the camera to describe your surroundings.",
+      "enableFrameProcessors": true
     }
+  ],
+  "react-native-fast-tflite",
+  "react-native-reanimated",
+  "expo-speech",
+  "expo-haptics"
+  ]
   }
 }
